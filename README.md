@@ -22,6 +22,7 @@
 - Perfectionnement in TypeScript and React
 
 ## 📚 Formations et Certifications
+- Master développeur full stack - Sup de Vinci - 2025/2027
 - Concepteur Développeur d'Application - Wild code school - 2024/2025
 - Développeur Web - Wild code school - 2024
 - POEC Java/Angular - Wild code school - 2023
